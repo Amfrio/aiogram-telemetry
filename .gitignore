@@ -1,0 +1,58 @@
+# Python bytecode and caches
+__pycache__/
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+# Compiled extensions and build artifacts
+*.so
+*.dll
+*.exe
+*.a
+*.whl
+build/
+dist/
+
+# Environment and virtualenvs
+.env
+.env.*
+.venv/
+venv/
+
+# Package/build metadata
+*.egg-info/
+.eggs/
+
+# Databases and data dumps
+*.db
+
+# Media and binary assets
+*.mp4
+*.webm
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.pdf
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+
+# Dependency directories
+node_modules/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE/editor settings
+.idea/
+.vscode/
+.DS_Store

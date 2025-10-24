@@ -1,0 +1,4 @@
+aiogram>=3
+redis>=5
+python-dotenv>=1.0
+prometheus-client>=0.20
